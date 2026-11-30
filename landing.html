@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-book Gratuito: Landing Pages de Alta Conversão</title>
+    <!-- Fontes Futuras (Orbitron e Exo 2) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lp-body">
+    <main class="lp-container">
+        <section class="lp-hero">
+            <span class="badge">MATERIAL GRATUITO</span>
+            <h1>Transforme Visitantes em Clientes Todos os Dias</h1>
+            <p class="subtitle">Aprenda a estruturar ofertas irresistíveis, escrever copys persuasivas e criar páginas rápidas que multiplicam suas vendas.</p>
+            
+            <ul class="benefits">
+                <li>✅ Checklist completo de conversão</li>
+                <li>✅ 5 modelos de títulos testados</li>
+                <li>✅ Guia prático de métricas e tráfego</li>
+            </ul>
+        </section>
+
+        <section class="lp-form-box">
+            <h2>Para onde devemos enviar o material?</h2>
+            <form id="leadForm" novalidate>
+                <div class="input-group">
+                    <label for="nome">Nome Completo *</label>
+                    <input type="text" id="nome" placeholder="Ex: João Silva" required>
+                    <small class="error-msg" id="erroNome"></small>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Melhor E-mail *</label>
+                    <input type="email" id="email" placeholder="Ex: joao@email.com" required>
+                    <small class="error-msg" id="erroEmail"></small>
+                </div>
+
+                <div class="input-group">
+                    <label for="whatsapp">WhatsApp *</label>
+                    <input type="tel" id="whatsapp" placeholder="(11) 99999-9999" maxlength="15" required>
+                    <small class="error-msg" id="erroWhats"></small>
+                </div>
+
+                <!-- Campo oculto para guardar de qual anúncio o lead veio -->
+                <input type="hidden" id="origemLead" name="origem">
+
+                <button type="submit" class="btn-submit">BAIXAR E-BOOK AGORA</button>
+                <p class="privacy-note">🔒 Seus dados estão seguros. Livre de spam.</p>
+            </form>
+
+            <!-- Mensagem de Sucesso (Oculta inicialmente) -->
+            <div id="successBox" class="success-box hidden">
+                <h3>🎉 Parabéns, <span id="userNameSuccess"></span>!</h3>
+                <p>Enviamos o E-book para o seu e-mail. Verifique sua caixa de entrada ou spam.</p>
+                <a href="index.html" class="btn-back">Voltar ao Portal</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
